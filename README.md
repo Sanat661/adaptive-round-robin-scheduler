@@ -60,4 +60,4 @@ This ensures:
 2. System calculates dynamic quantum  
 3. Process executes for quantum time  
 4. Remaining processes are updated  
-5. Cycle repeats until completion  
+5. Cycle repeats until completion
